@@ -1,0 +1,8 @@
+
+{
+  "name": "TEIF Elfatoora Extractor",
+  "description": "A professional tool for Tunisian businesses to extract data from invoices and generate UBL 2.1 compliant XML for the Elfatoora (TTN) system.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
