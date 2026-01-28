@@ -12,7 +12,7 @@ export const extractInvoiceData = async (
 ): Promise<ExtractionResult> => {
   
   // 1. Point this to your WordPress REST API endpoint
-  const WP_PROXY_URL = "https://ahmedseddikbeldi.tn/wp-json/invoice-app/v1/convert";
+  const WP_PROXY_URL = "https://ahmedseddikbeldi.tn/wp-json/elfatoora/v2/convert";
 
   // 2. Prepare the payload exactly how Gemini expects it
   const payload = {
